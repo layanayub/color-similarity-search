@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>ColorBloom</title>
+    <style>
+        body {
+            background: #fff5f7;
+            font-family: Arial;
+            text-align: center;
+            color: #805568;
+        }
+
+        h1 {
+            font-size: 45px;
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 8px;
+        }
+
+        button {
+            background: #e8b4c8;
+            color: #543344;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ColorBloom ♡</h1>
+    <p>Find images with similar colors.</p>
+
+    <h2>Image Gallery</h2>
+
+    <div id="gallery"></div>
+
+    <script>
+        for (let i = 1; i <= 20; i++) {
+            let number = String(i).padStart(2, "0");
+            let img = document.createElement("img");
+            img.src = "images/image_" + number + ".jpg";
+            document.getElementById("gallery").appendChild(img);
+        }
+    </script>
+
+<div id="results"></div>
+<script src="search.js"></script>
+</body>
+</html>
